@@ -2,17 +2,51 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Mondriaan Matin</title>
+    <title>mondriaan</title>
     <style>
         * {
             box-sizing: border-box;
         }
+
+        body {
+            margin: 0;
+            padding: 0;
+            padding-top: 70px;
+        }
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: darkred;
+            padding: 18px 30px;
+            display: flex;
+            gap: 35px;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            box-sizing: border-box;
+            z-index: 1000;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .navbar a:hover {
+            text-decoration: underline;
+        }
+
         .painting {
             display: flex;
             flex-wrap: wrap;
             width: 50vh;
             height: 50vh;
             border: 5px solid black;
+            margin: 20px auto;
         }
 
         .row {
@@ -23,48 +57,97 @@
         .cell {
             flex: 1;
             border: 1px solid green;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
         }
 
         .third {
             flex: 0 0 33.3333%;
+            background-color: #000000;
         }
+
         .stack {
             display: flex;
             flex-direction: column;
             flex: 1;
         }
+
         .stack .row {
             flex: 1;
+        }
+
+        .one {
+            background-color: yellow;
+        }
+
+        .two {
+            background-color: red;
+            color: black;
+        }
+
+        .four {
+            background-color: black;
+        }
+
+        .five {
+            background: grey;
+        }
+
+        .six {
+            background-color: darkgreen;
+        }
+
+        .seven {
+            background-color: orange;
+        }
+
+        .eight {
+            background-color: lightseagreen;
+        }
+
+        .nine {
+            background-color: tan;
         }
     </style>
 </head>
 <body>
+<nav class="navbar">
+    <a href="../week%201/matin.html">week 1</a>
+    <a href="../week%202/week%202.html">week 2</a>
+    <a href="../week%203/week%203.html">week 3</a>
+    <a href="../week%204/flexbox.html">week 4</a>
+    <a href="../week%205/week%205.html">week 5</a>
+    <a href="../week%206/week%206.html">week 6</a>
+    <a href="../week%207/week%207.html">week 7</a>
+    <a href="../week%208/week%208.html">week 8</a>
+</nav>
 <div class="painting">
     <div class="row">
-        <div class="cell"></div>
-        <div class="cell"></div>
-
+        <div class="cell one">1</div>
+        <div class="cell two">2</div>
     </div>
     <div class="row">
-        <div class="cell third"></div>
-
+        <div class="cell third">3</div>
         <div class="stack">
             <div class="row">
-                <div class="cell"></div>
+                <div class="cell four">4</div>
             </div>
+
             <div class="row">
-                <div class="cell"></div>
-                <div class="cell"></div>
+                <div class="cell five">5</div>
+                <div class="cell six">6</div>
             </div>
         </div>
-
     </div>
     <div class="row">
-        <div class="cell"></div>
-        <div class="cell"></div>
-        <div class="cell"></div>
+        <div class="cell seven">7</div>
+        <div class="cell eight">8</div>
+        <div class="cell nine">9</div>
     </div>
-
 </div>
 </body>
 </html>

@@ -1,0 +1,19 @@
+body {
+    margin: 0;
+}
+
+.rij {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.block {
+    flex: 1;
+    height: 10rem;
+    background: blue;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

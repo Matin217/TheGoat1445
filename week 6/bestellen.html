@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MrChikin - Bestellen</title>
+    <link rel="stylesheet" href="bestellen.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="../index.html">Index</a>
+        <a href="bestellen.html">Bestellen</a>
+    </nav>
+</header>
+
+<main>
+    <h1>Bestel bij MrChikin</h1>
+
+    <form action="#" method="POST">
+        <label for="naam">Volledige naam:</label>
+        <input type="text" id="naam" name="naam" required>
+
+        <label for="email">E-mailadres:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="postcode">Postcode:</label>
+        <input type="text" id="postcode" name="postcode" pattern="[1-9][0-9]{3}\s?[A-Za-z]{2}" placeholder="1234 AB" required>
+
+        <label for="menu">Kies je menu:</label>
+        <select id="menu" name="menu">
+            <option value="strips">Crispy Chicken Strips (6 stuks)</option>
+            <option value="wings">Spicy Wings Bucket (12 stuks)</option>
+            <option value="burger">MrChikin Smash Burger Menu</option>
+            <option value="veggie">Veggie Strips</option>
+        </select>
+
+        <label for="aantal">Aantal porties:</label>
+        <input type="number" id="aantal" name="aantal" min="1" max="10" value="1">
+
+        <label for="datum">Bezorgdatum:</label>
+        <input type="date" id="datum" name="datum" required>
+
+        <label for="opmerking">Opmerkingen:</label>
+        <textarea id="opmerking" name="opmerking" rows="4" placeholder="Bijv. extra saus of allergieën"></textarea>
+
+        <button type="submit">Bestelling plaatsen</button>
+    </form>
+</main>
+
+</body>
+</html>
